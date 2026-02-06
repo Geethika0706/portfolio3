@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Geethika | Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* 🌌 Background */
+body {
+  background: linear-gradient(180deg, #000814, #001d3d, #003566);
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* 🚀 Rockets */
+.rockets span {
+  position: fixed;
+  bottom: -60px;
+  font-size: 26px;
+  opacity: 0.25;
+  animation: fly 16s linear infinite;
+  z-index: 0;
+}
+.rockets span:nth-child(1){left:20%;}
+.rockets span:nth-child(2){left:50%;animation-duration:20s;}
+.rockets span:nth-child(3){left:80%;animation-duration:14s;}
+
+@keyframes fly {
+  from { transform: translateY(0) rotate(-45deg); }
+  to { transform: translateY(-140vh) rotate(-45deg); }
+}
+
+/* 📦 Glass Section */
+.section {
+  max-width: 900px;
+  margin: 120px auto;
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(18px);
+  border-radius: 30px;
+  padding: 50px;
+  box-shadow: 0 25px 50px rgba(0,0,0,0.6);
+  position: relative;
+  z-index: 1;
+}
+
+/* 🎯 Hero */
+.hero {
+  text-align: center;
+}
+
+.profile {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #ffd369;
+  box-shadow: 0 0 25px rgba(255,211,105,0.6);
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: 32px;
+}
+
+.hero span {
+  color: #ffd369;
+}
+
+.hero p {
+  margin: 12px 0 25px;
+  font-size: 18px;
+}
+
+/* 🔗 Contact Icons */
+.contact-icons {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+.contact-icons a {
+  background: rgba(255,255,255,0.15);
+  padding: 14px;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+.contact-icons img {
+  width: 34px;
+}
+
+.contact-icons a:hover {
+  background: #ffd369;
+  transform: scale(1.1);
+}
+
+/* 📄 Resume Button */
+.resume-btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 14px 28px;
+  background: #ffd369;
+  color: #000;
+  font-weight: bold;
+  border-radius: 25px;
+  text-decoration: none;
+}
+
+/* 📌 Side Heading */
+.side-title {
+  font-size: 28px;
+  color: #ffd369;
+  margin-bottom: 25px;
+}
+
+/* Lists */
+ul {
+  list-style: none;
+}
+
+ul li {
+  background: rgba(255,255,255,0.15);
+  padding: 16px 22px;
+  margin-bottom: 14px;
+  border-radius: 14px;
+}
+
+/* 📱 Responsive */
+@media (max-width: 600px) {
+  .section {
+    margin: 80px 15px;
+    padding: 30px;
+  }
+  .hero h1 {
+    font-size: 26px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🚀 Rockets -->
+<div class="rockets">
+  <span>🚀</span>
+  <span>🚀</span>
+  <span>🚀</span>
+</div>
+
+<!-- HERO / CONTACT -->
+<section class="section hero">
+  <img src="profile.jpg" class="profile" alt="Geethika">
+
+  <h1>Hello, I’m <span>Boppineedi Geethika</span></h1>
+  <p>Junior Web Developer building clean, user-friendly applications.</p>
+
+  <div class="contact-icons">
+    <a href="https://www.linkedin.com/in/geethika-boppineedi-b0a352366" target="_blank">
+      <img src="linkedin - Copy.webp">
+    </a>
+    <a href="https://github.com/Geethika0706" target="_blank">
+      <img src="github.png">
+    </a>
+  </div>
+
+  <a href="Resume.pdf" target="_blank" class="resume-btn">View Resume</a>
+</section>
+
+<!-- SKILLS -->
+<section class="section">
+  <div class="side-title">Skills</div>
+
+  <ul>
+    <li><b>Technical:</b> C, Java, Python, HTML, CSS</li>
+    <li><b>Soft Skills:</b> Communication, Teamwork, Problem Solving, Adaptability, Time Management</li>
+  </ul>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="section">
+  <div class="side-title">Experience</div>
+
+  <ul>
+    <li>
+      <b>Vibe Coder Intern — 90 Heal</b><br><br>
+      Worked as a <b>Vibe Coder Intern</b> at 90 Heal, contributing to the development of
+      interactive and user-friendly web interfaces. Collaborated with team members
+      to convert ideas into functional UI components, enhanced front-end responsiveness,
+      and gained hands-on experience with real-world web development practices.
+    </li>
+  </ul>
+</section>
+
+<!-- EXTRA CURRICULAR ACTIVITIES -->
+<section class="section">
+  <div class="side-title">Extra-Curricular Activities</div>
+
+  <ul>
+    <li>
+      <b>Photo Booth Volunteer — College Branch Fest</b><br><br>
+      Volunteered as a <b>Photo Booth Coordinator</b> during the college branch fest,
+      assisting in managing photography activities, coordinating with participants,
+      and ensuring smooth execution of the event. This experience strengthened my
+      communication skills, teamwork, and ability to handle responsibilities in a
+      dynamic environment.
+    </li>
+  </ul>
+</section>
+
+
+
+<!-- PROJECTS -->
+<section class="section">
+  <div class="side-title">Projects</div>
+
+  <ul>
+    <li><b>Portfolio Website</b> – Responsive personal portfolio using HTML & CSS</li>
+  </ul>
+</section>
+
+<!-- CERTIFICATES -->
+<section class="section">
+  <div class="side-title">Certificates</div>
+
+  <ul>
+    <li>
+      <b>Hackathon Certificate</b><br>
+      Vedic Vision Hackathon 2K25 – Participation Certificate<br><br>
+
+      <a href="vedic vision 2k25.pdf" target="_blank" class="resume-btn">
+        View Certificate
+      </a>
+    </li>
+
+    <li>
+      <b>Machine Learning Program Certificate</b><br>
+      ML Xplorer – Hands-on Machine Learning Project<br><br>
+
+      <a href="B Geethika_MLExplore_Certificate.pdf" target="_blank" class="resume-btn">
+        View Certificate
+      </a>
+    </li>
+  </ul>
+</section>
+
+
+</body>
+</html>
